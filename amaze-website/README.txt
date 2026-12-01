@@ -1,0 +1,3 @@
+Open index.html in your browser. No installation required. Upload all files together to a static host. WhatsApp enquiries use the supplied business number; bookings require manual confirmation. Dates are in India Standard Time. Vehicle illustrations are generic, not actual fleet photos. Thar is listed only in extension terms because no base rate was supplied. Confirm the map link and rental terms before publication. No payments or live availability are implemented.
+
+Customer age and Indian mobile number are required and included in WhatsApp enquiries. Age is checked for a whole number from 1 to 120; rental eligibility must be confirmed manually.
