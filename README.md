@@ -19,6 +19,14 @@ Static site: no installation or build step required.
 - Multi-day rates (2–7 days) are confirmed by the operator on enquiry.
 - Floating icon-only WhatsApp and location buttons are shown on every screen.
 
+## Review & estimate (v7)
+
+- "Enquire Now" shows a review panel with all entered details and an **estimated base rental cost**; "Edit details" returns to the form.
+- "Book Now · WhatsApp" opens WhatsApp pre-filled with the details and the estimate.
+- Multi-day estimates = daily rate × number of days; the 12-hour rate applies only to the 12-hour option.
+- Estimates exclude the security deposit, fuel, tolls and extra charges — the operator confirms final pricing.
+- Changing any field invalidates the review, so the estimate can't go stale.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
