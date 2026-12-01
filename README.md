@@ -33,6 +33,13 @@ Static site: no installation or build step required.
 - Pickup is entered as a **date** plus a **whole-hour IST select** (12 AM – 11 PM) instead of a single date-time field.
 - Times in the summary and the WhatsApp message omit minutes (e.g. `2026-12-02 3 PM`).
 
+## Form layout (v9)
+
+- The booking form is now a 2-column grid (max-width 780px, centred), with the name field spanning the full width.
+- Inputs and selects are forced to `width:100%`/`min-width:0` so nothing overflows.
+- Below 360px the form collapses to a single column.
+- `index.html` is now formatted one field per line; markup and functionality are unchanged.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
