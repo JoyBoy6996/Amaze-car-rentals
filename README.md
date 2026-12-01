@@ -27,6 +27,12 @@ Static site: no installation or build step required.
 - Estimates exclude the security deposit, fuel, tolls and extra charges — the operator confirms final pricing.
 - Changing any field invalidates the review, so the estimate can't go stale.
 
+## Modal review & hourly pickup (v8)
+
+- The booking summary now opens as a native `<dialog>` modal (dimmed, blurred backdrop, × to close, Esc supported, page scroll locked while open).
+- Pickup is entered as a **date** plus a **whole-hour IST select** (12 AM – 11 PM) instead of a single date-time field.
+- Times in the summary and the WhatsApp message omit minutes (e.g. `2026-12-02 3 PM`).
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
