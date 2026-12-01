@@ -13,6 +13,12 @@ Static site: no installation or build step required.
 - Dates are in India Standard Time.
 - No payments or live availability are implemented.
 
+## Booking flow (v5)
+
+- Select pickup date/time (IST) and a rental duration; the return date/time is calculated automatically.
+- Multi-day rates (2–7 days) are confirmed by the operator on enquiry.
+- Floating icon-only WhatsApp and location buttons are shown on every screen.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
