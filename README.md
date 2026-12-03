@@ -57,6 +57,18 @@ Static site: no installation or build step required.
 - Images are **representative illustrations, not actual fleet photos** — replace `cars/*.svg` with real/licensed images and update the matching `src` paths in `script.js`.
 - Transmission is omitted pending confirmation; verify Innova Crysta fuel type and seating for the actual vehicle.
 
+## Policies & booking terms (v12)
+
+- **Custom whole-day rentals** — new "Custom days" duration option reveals a days field (min 1 day).
+- **18+ validation** — the age field now has `min="18"`; FAQ states drivers must be at least 18 and bring a driving licence and Aadhaar card.
+- **Payment terms** — 50% advance, remaining balance on WhatsApp; unlimited kilometres; office pickup only; security (bike, laptop or cash) agreed at booking.
+- **Review panel** shows the advance (50%) and remaining balance alongside the estimate, and the Book Now button requires ticking the rental-terms agreement.
+- **Enquiry reference** — each enquiry gets a short `AMZ-…` reference included in the WhatsApp message.
+- New policy cards, a payment breakdown block, and extra FAQs (advance, kilometre limit, security, delivery).
+- Google review link added.
+
+All payments and security are arranged manually — there is no server-side booking or payment storage.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
