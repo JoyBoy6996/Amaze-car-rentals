@@ -48,6 +48,15 @@ Static site: no installation or build step required.
 - The enquiry/estimate resolves a chosen model back to its category for pricing, so model names never break the price.
 - Section heading is now "Explore our fleet".
 
+## Individual car cards & effects (v11)
+
+- Each model gets its own swipeable card with a locally authored SVG illustration from `cars/` (baleno, dzire, swift, altroz, brezza, ertiga, innova, xl6).
+- Fleet rail supports horizontal swipe, plus prev/next buttons, and shows a "Swipe to explore" hint.
+- Cards label seats (5 / 6 for XL6 / 7), fuel (petrol) and both 12h and 24h prices.
+- Branded intro splash (logo + loading bar) and hero parallax; both respect `prefers-reduced-motion`.
+- Images are **representative illustrations, not actual fleet photos** — replace `cars/*.svg` with real/licensed images and update the matching `src` paths in `script.js`.
+- Transmission is omitted pending confirmation; verify Innova Crysta fuel type and seating for the actual vehicle.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
