@@ -1,0 +1,11 @@
+(() => {
+ const id=window.AMAZE_GA_ID||'', valid=/^G-[A-Z0-9]+$/.test(id); let active=false, consent=false;
+ const banner=document.querySelector('#analytics-consent');
+ const get=()=>{try{return localStorage.getItem('amaze-analytics');}catch{return null;}};
+ function start(){if(!valid||active)return;active=true;window['ga-disable-'+id]=false;window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};window.gtag('js',new Date());window.gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});window.gtag('event','page_view',{page_location:location.origin+location.pathname,page_title:document.title,page_referrer:''});const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.append(script);}
+ window.amazeTrack=(event,params={})=>{if(active&&consent)window.gtag('event',event,params);};
+ function choose(yes){consent=yes;try{localStorage.setItem('amaze-analytics',yes?'yes':'no');}catch{}banner.hidden=true;if(yes){if(active)window['ga-disable-'+id]=false;start();}else{if(valid)window['ga-disable-'+id]=true;}}
+ document.querySelector('#analytics-allow').onclick=()=>choose(true);document.querySelector('#analytics-deny').onclick=()=>choose(false);document.querySelector('#analytics-settings').onclick=()=>{banner.hidden=false;};if(valid&&get()==='yes'){consent=true;start();}else if(valid&&!get())banner.hidden=false;
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';if(h.startsWith('https://wa.me/'))window.amazeTrack('whatsapp_click');else if(h.includes('maps.app.goo.gl'))window.amazeTrack('directions_click');else if(h.includes('instagram.com'))window.amazeTrack('instagram_click');else if(h.includes('goo.gl/maps'))window.amazeTrack('review_click');});
+ document.querySelector('#share-site').onclick=async()=>{const url='https://amaze-car-rentals.vercel.app/';try{if(navigator.share)await navigator.share({title:'Amaze Car Rentals',url});else {await navigator.clipboard.writeText(url);document.querySelector('#share-status').textContent='Website link copied.';}window.amazeTrack('website_share');}catch{document.querySelector('#share-status').textContent='Share this link: '+url;}};
+})();

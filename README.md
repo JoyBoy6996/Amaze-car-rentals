@@ -69,6 +69,16 @@ Static site: no installation or build step required.
 
 All payments and security are arranged manually — there is no server-side booking or payment storage.
 
+## SEO, privacy & analytics (v13.1)
+
+- **SEO**: rewritten title/description targeting "self-drive car rentals in Hyderabad", canonical URL, `robots` meta, Open Graph + Twitter image (`social-preview.jpg`), `favicon.png`, `robots.txt` and `sitemap.xml`.
+- **Privacy**: new `privacy.html` explaining that booking details are prepared locally in the browser and only sent when the customer continues to WhatsApp.
+- **Analytics**: GA4 via `analytics.js` + `analytics-config.js` (ID `G-LP1BX0J6VT`). Loads **only after consent**; a cookie-style banner offers Allow / Deny / Settings, the choice is remembered in `localStorage`, and tracking stops if consent is withdrawn.
+- Custom events: `booking_summary_open`, `booking_whatsapp_click`, `whatsapp_click`, `directions_click`, `instagram_click`, `review_click`, `website_share`. No advertising features.
+- **Share button** using the Web Share API with clipboard fallback; new service-area tags on the page.
+- **Deployment notes**: `analytics.js` expects the site at `https://amaze-car-rentals.vercel.app/` (also hardcoded in canonical, OG tags, `robots.txt`, `sitemap.xml` and the share URL). In GA4, disable enhanced measurement (form interactions / outbound clicks) and keep advertising features off. A WhatsApp click is an enquiry, not a confirmed rental.
+- Before publishing: verify the privacy notice matches actual business practice, and confirm the Google Business Profile details/photos.
+
 ## Before publishing
 
 - Confirm the map link and rental terms.

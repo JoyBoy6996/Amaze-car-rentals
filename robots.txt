@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amaze-car-rentals.vercel.app/sitemap.xml
