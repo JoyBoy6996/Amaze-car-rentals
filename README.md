@@ -78,6 +78,7 @@ All payments and security are arranged manually — there is no server-side book
 - **Share button** using the Web Share API with clipboard fallback; new service-area tags on the page.
 - **Deployment notes**: `analytics.js` expects the site at `https://amaze-car-rentals.vercel.app/` (also hardcoded in canonical, OG tags, `robots.txt`, `sitemap.xml` and the share URL). In GA4, disable enhanced measurement (form interactions / outbound clicks) and keep advertising features off. A WhatsApp click is an enquiry, not a confirmed rental.
 - Before publishing: verify the privacy notice matches actual business practice, and confirm the Google Business Profile details/photos.
+- **v13.2:** Google Search Console verification meta tag added to `index.html` (site already verified for the `vercel.app` URL).
 
 ## Before publishing
 
