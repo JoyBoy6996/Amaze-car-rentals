@@ -16,3 +16,5 @@
 #book label {min-width:0;}
 #book input,#book select {width:100%;min-width:0;box-sizing:border-box;}
 @media(max-width:360px){#book {grid-template-columns:1fr;}}
+
+.fleet-models{list-style:none;padding:0;margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}.fleet-models li{margin:0}.fleet-models button{font:inherit;font-size:.9rem;color:inherit;background:rgba(128,128,128,.12);border:1px solid rgba(128,128,128,.4);border-radius:8px;padding:8px 12px;cursor:pointer}.fleet-models button:hover,.fleet-models button:focus-visible{border-color:#ff8500;color:#ff8500}

@@ -40,6 +40,14 @@ Static site: no installation or build step required.
 - Below 360px the form collapses to a single column.
 - `index.html` is now formatted one field per line; markup and functionality are unchanged.
 
+## Models & fleet (v10)
+
+- Each category now lists its actual models: **5-Seater** → Baleno, Swift Dzire, Swift, Tata Altroz, Brezza; **6/7-Seater** → Ertiga, Innova Crysta, XL6 (6-seater).
+- The car dropdown is grouped by category (`<optgroup>`), offering "Any model" plus each specific model.
+- Fleet cards show model chips; clicking one pre-selects that model in the booking form.
+- The enquiry/estimate resolves a chosen model back to its category for pricing, so model names never break the price.
+- Section heading is now "Explore our fleet".
+
 ## Before publishing
 
 - Confirm the map link and rental terms.
